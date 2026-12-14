@@ -1,182 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Projects | Krish Sharma</title>
-
+    <title>Projects | Krish Sharma</title>
     <link rel="stylesheet" href="style.css">
-
-    <style>
-        .projects-section {
-            min-height: 80vh;
-            padding: 70px 20px;
-            text-align: center;
-        }
-
-        .projects-section h1 {
-            font-size: 42px;
-            margin-bottom: 10px;
-        }
-
-        .section-subtitle {
-            color: #94a3b8;
-            margin-bottom: 50px;
-        }
-
-        .projects-container {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 30px;
-            max-width: 1100px;
-            margin: auto;
-        }
-
-        .project-card {
-            width: 320px;
-            padding: 30px;
-            text-align: left;
-            background: rgba(30, 41, 59, 0.7);
-            border: 1px solid rgba(96, 165, 250, 0.3);
-            border-radius: 18px;
-            transition: 0.4s;
-        }
-
-        .project-card:hover {
-            transform: translateY(-12px);
-            border-color: #60a5fa;
-            box-shadow: 0 10px 35px rgba(59, 130, 246, 0.2);
-        }
-
-        .project-card h2 {
-            color: #60a5fa;
-            margin-bottom: 15px;
-        }
-
-        .project-card p {
-            color: #cbd5e1;
-            line-height: 1.7;
-            margin-bottom: 20px;
-        }
-
-        .project-card span {
-            display: inline-block;
-            background: #1e40af;
-            padding: 7px 12px;
-            border-radius: 20px;
-            font-size: 12px;
-            margin: 4px;
-        }
-
-        .project-badge {
-            display: inline-block;
-            background: #7c3aed;
-            padding: 7px 14px;
-            border-radius: 20px;
-            font-size: 12px;
-            margin-bottom: 18px;
-        }
-
-        .featured {
-            border: 1px solid #8b5cf6;
-        }
-
-        .team-name {
-            color: #93c5fd;
-            margin-top: 20px;
-        }
-
-        @media (max-width: 600px) {
-            .projects-section h1 {
-                font-size: 32px;
-            }
-
-            .project-card {
-                width: 100%;
-            }
-        }
-    </style>
 </head>
 
-<body>
+<body class="projects-page">
 
-    <!-- Navigation Bar -->
-    <header>
+    <header class="projects-header">
         <nav>
-            <h2>Krish Sharma</h2>
-
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+            <h2 class="logo">Krish Sharma</h2>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html" class="active">Projects</a>
+                <a href="contact.html">Contact</a>
+            </div>
         </nav>
     </header>
 
-    <!-- Projects Section -->
-    <section class="projects-section">
+    <main class="projects-layout">
 
-        <h1>My Projects</h1>
+        <!-- LEFT PROFILE SECTION -->
+        <aside class="projects-profile">
 
-        <p class="section-subtitle">
-            Turning ideas into real-world solutions.
-        </p>
+            <div class="profile-avatar">
+                <img src="images/profile.jpeg"
+                     alt="Krish Sharma"
+                     class="projects-profile-photo">
+            </div>
 
-        <div class="projects-container">
+            <h1>Krish Sharma</h1>
+            <h3>BCA Student | Aspiring Developer</h3>
 
-            <!-- Portfolio Project -->
-            <div class="project-card">
+            <p class="profile-description">
+                Hello! I'm Krish Sharma, a BCA student at SRMU.
+                I enjoy learning new technologies, writing code
+                and building creative digital solutions.
 
-                <h2>Personal Portfolio</h2>
+                I'm continuously improving my development skills
+                and working on projects that turn ideas into reality.
+            </p>
 
-                <p>
-                    A personal website showcasing my introduction,
-                    education, technical skills, projects and
-                    contact information.
-                </p>
-
+            <div class="profile-tags">
                 <span>HTML</span>
                 <span>CSS</span>
                 <span>JavaScript</span>
-
+                <span>Problem Solving</span>
             </div>
 
-            <!-- SIH Project -->
-            <div class="project-card featured">
+            <a href="https://github.com/Krish122006"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="profile-github">
+                Visit My GitHub ↗
+            </a>
 
-                <div class="project-badge">
-                    Smart India Hackathon
-                </div>
+        </aside>
 
-                <h2>AI BidGuard</h2>
+        <!-- RIGHT PROJECT SECTION -->
+        <section class="projects-content">
 
+            <div class="projects-heading">
+                <span class="small-title">MY WORK</span>
+                <h2>Projects & Creations</h2>
                 <p>
-                    An AI-powered Bid Compliance and Risk
-                    Verification Platform designed to analyse
-                    GeM tender documents, identify missing
-                    documents, detect inconsistencies and
-                    assess bidding risks.
+                    Exploring technology, building ideas
+                    and creating solutions.
                 </p>
+            </div>
 
-                <span>Artificial Intelligence</span>
-                <span>Document Analysis</span>
-                <span>Risk Assessment</span>
+            <div class="projects-container">
 
-                <h4 class="team-name">
-                    Team: Vertex3
-                </h4>
+                <!-- PROJECT 01 -->
+                <article class="project-card">
+                    <div class="project-number">PROJECT 01</div>
+                    <div class="project-icon">💻</div>
+
+                    <h2>Personal Portfolio</h2>
+
+                    <p>
+                        My personal developer portfolio, built to
+                        showcase my background, technical skills,
+                        projects and ways to connect with me.
+                    </p>
+
+                    <div class="tech-stack">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/Krish122006/krishportfolio"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-btn github-btn">
+                            GitHub ↗
+                        </a>
+
+                        <a href="https://krish122006.github.io/krishportfolio/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-btn demo-btn">
+                            Live Demo ↗
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PROJECT 02 -->
+                <article class="project-card">
+                    <div class="project-number">PROJECT 02</div>
+                    <div class="project-icon">🤖</div>
+
+                    <div class="project-badge">
+                        Smart India Hackathon Project
+                    </div>
+
+                    <h2>AI BidGuard</h2>
+
+                    <p>
+                        An AI-powered Bid Compliance and Risk
+                        Verification Platform designed to analyse
+                        GeM tender documents, identify missing
+                        documents, detect inconsistencies and
+                        assess bidding risks.
+                    </p>
+
+                    <div class="tech-stack">
+                        <span>Artificial Intelligence</span>
+                        <span>Document Analysis</span>
+                        <span>Risk Assessment</span>
+                    </div>
+
+                    <h4 class="team-name">Team Vertex3</h4>
+                </article>
 
             </div>
 
-        </div>
+            <div class="coming-soon">
+                <h3>More Projects Coming Soon 🚀</h3>
+                <p>
+                    I'm continuously learning and working
+                    on new ideas.
+                </p>
+            </div>
 
-    </section>
+        </section>
 
-    <!-- Footer -->
+    </main>
+
     <footer>
         <p>© 2026 Krish Sharma | All Rights Reserved</p>
     </footer>
