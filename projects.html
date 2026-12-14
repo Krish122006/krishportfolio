@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects | Krish Sharma</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .projects-section {
+            min-height: 80vh;
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        .projects-section h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .section-subtitle {
+            color: #94a3b8;
+            margin-bottom: 50px;
+        }
+
+        .projects-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .project-card {
+            width: 320px;
+            padding: 30px;
+            text-align: left;
+            background: rgba(30, 41, 59, 0.7);
+            border: 1px solid rgba(96, 165, 250, 0.3);
+            border-radius: 18px;
+            transition: 0.4s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-12px);
+            border-color: #60a5fa;
+            box-shadow: 0 10px 35px rgba(59, 130, 246, 0.2);
+        }
+
+        .project-card h2 {
+            color: #60a5fa;
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            color: #cbd5e1;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .project-card span {
+            display: inline-block;
+            background: #1e40af;
+            padding: 7px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin: 4px;
+        }
+
+        .project-badge {
+            display: inline-block;
+            background: #7c3aed;
+            padding: 7px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-bottom: 18px;
+        }
+
+        .featured {
+            border: 1px solid #8b5cf6;
+        }
+
+        .team-name {
+            color: #93c5fd;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .projects-section h1 {
+                font-size: 32px;
+            }
+
+            .project-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h2>Krish Sharma</h2>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Projects Section -->
+    <section class="projects-section">
+
+        <h1>My Projects</h1>
+
+        <p class="section-subtitle">
+            Turning ideas into real-world solutions.
+        </p>
+
+        <div class="projects-container">
+
+            <!-- Portfolio Project -->
+            <div class="project-card">
+
+                <h2>Personal Portfolio</h2>
+
+                <p>
+                    A personal website showcasing my introduction,
+                    education, technical skills, projects and
+                    contact information.
+                </p>
+
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+
+            </div>
+
+            <!-- SIH Project -->
+            <div class="project-card featured">
+
+                <div class="project-badge">
+                    Smart India Hackathon
+                </div>
+
+                <h2>AI BidGuard</h2>
+
+                <p>
+                    An AI-powered Bid Compliance and Risk
+                    Verification Platform designed to analyse
+                    GeM tender documents, identify missing
+                    documents, detect inconsistencies and
+                    assess bidding risks.
+                </p>
+
+                <span>Artificial Intelligence</span>
+                <span>Document Analysis</span>
+                <span>Risk Assessment</span>
+
+                <h4 class="team-name">
+                    Team: Vertex3
+                </h4>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Krish Sharma | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Me | Krish Sharma</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .contact-section {
+            max-width: 750px;
+            margin: 40px auto;
+            padding: 40px;
+            background: rgba(30, 41, 59, 0.65);
+            border: 1px solid #334b70;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .contact-section h1 {
+            font-size: 42px;
+            color: #60a5fa;
+            margin-bottom: 12px;
+        }
+
+        .contact-section > p {
+            color: #cbd5e1;
+            margin-bottom: 25px;
+        }
+
+        .contact-details {
+            margin: 25px 0;
+            line-height: 2.2;
+        }
+
+        .contact-details a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 28px;
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+
+        .whatsapp-btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+        }
+
+        .contact-section hr {
+            border: none;
+            height: 1px;
+            background: #334155;
+            margin: 35px 0;
+        }
+
+        .contact-section h2 {
+            margin-bottom: 22px;
+        }
+
+        .contact-section form {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .contact-section input,
+        .contact-section textarea {
+            width: 100%;
+            padding: 17px 20px;
+            background: #0b1120;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            color: white;
+            font-size: 15px;
+            font-family: inherit;
+            transition: 0.3s;
+        }
+
+        .contact-section input:focus,
+        .contact-section textarea:focus {
+            outline: none;
+            border-color: #3b82f6;
+            box-shadow: 0 0 12px rgba(59, 130, 246, 0.2);
+        }
+
+        .contact-section input::placeholder,
+        .contact-section textarea::placeholder {
+            color: #94a3b8;
+        }
+
+        .contact-section textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .contact-section button {
+            padding: 16px;
+            border: none;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #2563eb, #3b82f6);
+            color: white;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .contact-section button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(59, 130, 246, 0.3);
+        }
+
+        @media (max-width: 600px) {
+            .contact-section {
+                padding: 25px 18px;
+                margin: 20px 10px;
+            }
+
+            .contact-section h1 {
+                font-size: 32px;
+            }
+
+            .whatsapp-btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2 class="logo">Krish Sharma</h2>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact Me</a>
+        </div>
+    </nav>
+
+    <!-- Main Contact Section -->
+    <main class="page-content">
+
+        <section class="contact-section">
+
+            <h1>Let's Talk!</h1>
+
+            <p>
+                Have a question, project idea or collaboration in mind?
+                I'd love to hear from you.
+            </p>
+
+            <!-- Contact Details -->
+            <div class="contact-details">
+
+                <p>
+                    <strong>Email:</strong>
+                    <a href="mailto:Krish42090@gmail.com">
+                        Krish42090@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Phone:</strong>
+                    <a href="tel:9335547482">
+                        9335547482
+                    </a>
+                </p>
+
+            </div>
+
+            <!-- WhatsApp Button -->
+            <a
+                href="https://wa.me/919335547482?text=Hello%20Krish!%20I%20visited%20your%20portfolio."
+                class="whatsapp-btn"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <span>✆</span>
+                Message Me on WhatsApp
+
+            </a>
+
+            <hr>
+
+            <!-- Contact Form -->
+            <h2>Send Me a Message</h2>
+
+            <form action="https://api.web3forms.com/submit" method="POST">
+
+                <!-- Web3Forms Access Key -->
+                <input
+                    type="hidden"
+                    name="access_key"
+                    value="a3ec0eec-e8d4-414e-92d5-122c4f21c22b">
+
+                <!-- Email Subject -->
+                <input
+                    type="hidden"
+                    name="subject"
+                    value="New Message from Krish Sharma Portfolio">
+
+                <!-- Spam Protection -->
+                <input
+                    type="checkbox"
+                    name="botcheck"
+                    style="display:none;">
+
+                <!-- Name -->
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Your Full Name"
+                    required>
+
+                <!-- Email -->
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Your Email Address"
+                    required>
+
+                <!-- Message -->
+                <textarea
+                    name="message"
+                    placeholder="Write your message here..."
+                    rows="6"
+                    required></textarea>
+
+                <!-- Submit -->
+                <button type="submit">
+                    Send Message →
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Krish Sharma. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
